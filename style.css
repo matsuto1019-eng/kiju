@@ -1,0 +1,831 @@
+/* ============================================
+   帰樹(kiju)サイト CSS
+   配色:オフホワイト #FAF9F6 / 苔色 #5A6F4C / 濃緑 #2E3A26
+   フォント:Noto Serif JP(和文)/ Cormorant Garamond(英文)
+   ============================================ */
+
+/* ===== リセット ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: "Noto Serif JP", "Yu Mincho", serif;
+  font-weight: 300;
+  color: #2E3A26;
+  background-color: #FAF9F6;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+/* ===== 共通レイアウト ===== */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.section-label {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.3em;
+  color: #5A6F4C;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.section-label.light {
+  color: #C8D0BC;
+}
+
+.section-title {
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  margin-bottom: 3rem;
+  line-height: 1.5;
+}
+
+.section-title.light {
+  color: #FAF9F6;
+}
+
+section {
+  padding: 120px 0;
+}
+
+/* ===== 1. ヘッダー ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(250, 249, 246, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 100;
+  border-bottom: 1px solid rgba(90, 111, 76, 0.1);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: #2E3A26;
+}
+
+.logo-en {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  color: #5A6F4C;
+  margin-left: 0.3em;
+}
+
+.nav {
+  display: flex;
+  gap: 2.2rem;
+}
+
+.nav a {
+  font-size: 0.92rem;
+  letter-spacing: 0.1em;
+  color: #2E3A26;
+  position: relative;
+}
+
+.nav-contact {
+  padding: 0.4em 1.2em;
+  border: 1px solid #5A6F4C;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.nav-contact:hover {
+  background-color: #5A6F4C;
+  color: #FAF9F6;
+  opacity: 1;
+}
+
+/* ===== 2. ヒーロー ===== */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.65);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #FAF9F6;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero-sub {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.35em;
+  line-height: 2;
+  opacity: 0.9;
+}
+
+/* ===== 3. なぜ今、紙の棺なのか ===== */
+.concept {
+  background-color: #FAF9F6;
+  text-align: center;
+}
+
+.concept-lead {
+  font-size: 1.05rem;
+  line-height: 2.2;
+  margin-bottom: 5rem;
+  color: #5A6F4C;
+}
+
+.concept-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  text-align: left;
+}
+
+.value-card {
+  padding: 2rem 1rem;
+  border-top: 1px solid rgba(90, 111, 76, 0.3);
+}
+
+.value-num {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  color: #5A6F4C;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.value-title {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.1em;
+}
+
+.value-text {
+  font-size: 0.95rem;
+  line-height: 2;
+  color: #4A5640;
+}
+
+/* ===== 4. 帰樹シリーズ ===== */
+.series {
+  background-color: #F4F2EC;
+  text-align: center;
+}
+
+.series-lead {
+  font-size: 1.05rem;
+  color: #5A6F4C;
+  margin-bottom: 5rem;
+  letter-spacing: 0.1em;
+}
+
+.product-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+  text-align: left;
+}
+
+.product-card {
+  background-color: #FAF9F6;
+  overflow: hidden;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(46, 58, 38, 0.12);
+}
+
+.product-image {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.product-body {
+  padding: 2.5rem 2rem;
+}
+
+.product-label {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.25em;
+  color: #5A6F4C;
+  margin-bottom: 0.8rem;
+}
+
+.product-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.2rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.4rem;
+}
+
+.product-sub {
+  font-size: 1rem;
+  color: #5A6F4C;
+  letter-spacing: 0.1em;
+  margin-bottom: 1.5rem;
+}
+
+.product-text {
+  font-size: 0.95rem;
+  line-height: 2;
+  color: #4A5640;
+}
+
+/* ===== 5. 葬儀社さまへ ===== */
+.business {
+  position: relative;
+  color: #FAF9F6;
+  overflow: hidden;
+}
+
+.business-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('images/business.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.5);
+  z-index: 1;
+}
+
+.business-inner {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.business-lead.light {
+  color: #E8EBE0;
+  font-size: 1.05rem;
+  line-height: 2.2;
+  margin-bottom: 5rem;
+}
+
+.business-points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  text-align: left;
+}
+
+.business-point {
+  padding: 2.5rem 2rem;
+  background-color: rgba(250, 249, 246, 0.08);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(250, 249, 246, 0.15);
+}
+
+.business-point h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.1em;
+  color: #FAF9F6;
+}
+
+.business-point p {
+  font-size: 0.95rem;
+  line-height: 2;
+  color: #D8DCCF;
+}
+
+/* ===== 6. 仕様・ロット ===== */
+.spec {
+  background-color: #FAF9F6;
+  text-align: center;
+}
+
+.spec-table-wrap {
+  overflow-x: auto;
+  margin-top: 2rem;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.spec-table thead th {
+  background-color: #5A6F4C;
+  color: #FAF9F6;
+  font-weight: 400;
+  padding: 1.2rem 1.5rem;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+}
+
+.spec-table thead th:first-child {
+  background-color: #2E3A26;
+}
+
+.spec-table tbody th {
+  background-color: #F4F2EC;
+  font-weight: 400;
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #E8E5DC;
+  color: #2E3A26;
+  letter-spacing: 0.05em;
+  width: 22%;
+}
+
+.spec-table tbody td {
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #E8E5DC;
+  font-size: 0.95rem;
+  color: #4A5640;
+}
+
+.spec-note {
+  margin-top: 2rem;
+  font-size: 0.88rem;
+  color: #5A6F4C;
+  text-align: right;
+}
+
+/* ===== 7. FAQ ===== */
+.faq {
+  background-color: #F4F2EC;
+  text-align: center;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(90, 111, 76, 0.2);
+  padding: 1.5rem 0;
+}
+
+.faq-item summary {
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  list-style: none;
+  padding-right: 2rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  color: #5A6F4C;
+  transition: transform 0.3s ease;
+}
+
+.faq-item[open] summary::after {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.faq-item summary:hover {
+  color: #5A6F4C;
+}
+
+.faq-item p {
+  padding-top: 1.2rem;
+  font-size: 0.95rem;
+  line-height: 2;
+  color: #4A5640;
+}
+
+/* ===== 8. お問い合わせ ===== */
+.contact {
+  background-color: #FAF9F6;
+  text-align: center;
+}
+
+.contact-lead {
+  font-size: 1.05rem;
+  color: #5A6F4C;
+  margin-bottom: 4rem;
+  letter-spacing: 0.05em;
+}
+
+.contact-form {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-row {
+  margin-bottom: 1.8rem;
+}
+
+.form-row label {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.08em;
+  color: #2E3A26;
+}
+
+.required {
+  display: inline-block;
+  font-size: 0.7rem;
+  background-color: #5A6F4C;
+  color: #FAF9F6;
+  padding: 0.15em 0.6em;
+  margin-left: 0.5em;
+  letter-spacing: 0.1em;
+  border-radius: 2px;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 0.9em 1em;
+  font-family: inherit;
+  font-size: 0.95rem;
+  border: 1px solid #C8C5BC;
+  background-color: #FAF9F6;
+  color: #2E3A26;
+  transition: border-color 0.3s ease;
+  border-radius: 0;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: #5A6F4C;
+}
+
+.form-row textarea {
+  resize: vertical;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  margin-top: 2rem;
+  padding: 1.2em;
+  font-family: inherit;
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  color: #FAF9F6;
+  background-color: #2E3A26;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #5A6F4C;
+}
+
+/* ===== 9. フッター ===== */
+.footer {
+  position: relative;
+  color: #FAF9F6;
+  padding: 100px 0 40px;
+  overflow: hidden;
+}
+
+.footer-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('images/footer.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.4);
+  z-index: 1;
+}
+
+.footer-inner {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  margin-bottom: 1rem;
+}
+
+.footer-tagline {
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 4rem;
+  color: #E8EBE0;
+}
+
+.footer-copy {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  color: #C8D0BC;
+}
+
+/* ===== レスポンシブはステップ5で追加 ===== */
+/* ===== タブレット(1024px以下) ===== */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 30px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .concept-values {
+    gap: 2rem;
+  }
+
+  .business-points {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* ===== スマホ(768px以下) ===== */
+@media (max-width: 768px) {
+  section {
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  /* ヘッダー */
+  .header-inner {
+    padding: 14px 20px;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .nav {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav a {
+    font-size: 0.8rem;
+  }
+
+  .nav-contact {
+    padding: 0.3em 0.9em;
+  }
+
+  /* ヒーロー */
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+    line-height: 1.7;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+    letter-spacing: 0.25em;
+  }
+
+  /* セクションタイトル */
+  .section-title {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+
+  /* コンセプト */
+  .concept-lead,
+  .series-lead,
+  .business-lead.light,
+  .contact-lead {
+    font-size: 0.95rem;
+    line-height: 2;
+    margin-bottom: 3rem;
+  }
+
+  .concept-values {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .value-card {
+    padding: 1.5rem 0;
+  }
+
+  .value-title {
+    font-size: 1.2rem;
+  }
+
+  /* シリーズ */
+  .product-cards {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .product-image {
+    height: 240px;
+  }
+
+  .product-body {
+    padding: 2rem 1.5rem;
+  }
+
+  .product-name {
+    font-size: 1.8rem;
+  }
+
+  /* 葬儀社さまへ */
+  .business-points {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .business-point {
+    padding: 2rem 1.5rem;
+  }
+
+  .business-point h3 {
+    font-size: 1.1rem;
+  }
+
+  /* 仕様表 */
+  .spec-table thead th,
+  .spec-table tbody th,
+  .spec-table tbody td {
+    padding: 1rem 0.8rem;
+    font-size: 0.88rem;
+  }
+
+  .spec-table tbody th {
+    width: 35%;
+  }
+
+  /* FAQ */
+  .faq-item summary {
+    font-size: 0.95rem;
+    padding-right: 1.5rem;
+  }
+
+  .faq-item p {
+    font-size: 0.9rem;
+  }
+
+  /* フォーム */
+  .form-row input,
+  .form-row select,
+  .form-row textarea {
+    padding: 0.8em;
+    font-size: 0.92rem;
+  }
+
+  .submit-btn {
+    padding: 1em;
+    font-size: 0.95rem;
+    letter-spacing: 0.2em;
+  }
+
+  /* フッター */
+  .footer {
+    padding: 70px 0 30px;
+  }
+
+  .footer-logo {
+    font-size: 1.4rem;
+  }
+
+  .footer-tagline {
+    font-size: 0.9rem;
+    margin-bottom: 3rem;
+  }
+}
+
+/* ===== 小型スマホ(400px以下) ===== */
+@media (max-width: 400px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .product-name {
+    font-size: 1.6rem;
+  }
+}
